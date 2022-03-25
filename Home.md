@@ -11,5 +11,6 @@ example:
 <br>
 ## All branch names should follow a similar structure:
 <br>
+
 **[type]WhatTheBranchIsAbout-InitialsOfBranchOwner**
 <hr>
